@@ -225,4 +225,4 @@ No license has currently been specified for this repository. Until a license is 
 
 ## Contact
 
-The prototype currently uses `hello@vairrigation.com` for contact links in the website interface.
+The prototype currently uses `info@vairrigation.org` for contact links in the website interface.
