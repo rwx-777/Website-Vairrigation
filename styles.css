@@ -162,3 +162,23 @@ footer {
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .btn { box-shadow: none; }
 }
+
+/* Strategic water allocation pilot */
+.allocation { background: var(--white); scroll-margin-top: 85px; }
+.allocation-kicker { color: var(--green); font-size: 15px; font-weight: 700; margin-bottom: 10px; }
+.allocation-panel { background: var(--paper); border: 1px solid var(--line); padding: clamp(16px,3vw,30px); border-radius: var(--radius); }
+.allocation-budget { font-size: 17px; font-weight: 700; color: var(--green-dark); margin-bottom: 18px; }
+.allocation-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.allocation-card { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+.allocation-card h3 { font-size: 19px; line-height: 1.25; min-height: 2.5em; }
+.allocation-card p, .allocation-detail { font-size: 16px; color: var(--muted); }
+.allocation-fields { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 5px; }
+.allocation-field { display: grid; place-items: center; aspect-ratio: 1.1; min-height: 34px; border-radius: 5px; font-size: 14px; font-weight: 700; color: #173621; background: #e6ddd1; }
+.allocation-field.full { color: white; background: #0a6b4c; }
+.allocation-field.mid { background: #bdd598; }
+.allocation-field.low { background: #ead29a; }
+.allocation-note { font-size: 14px; color: var(--muted); margin-top: 20px; }
+.allocation-detail { margin: 24px 0 20px; max-width: 77ch; }
+@media (max-width: 1050px) { nav ul { gap: 12px; } }
+@media (max-width: 900px) { .allocation-grid { grid-template-columns: 1fr; } .allocation-card h3 { min-height: 0; } .allocation-fields { grid-template-columns: repeat(8,minmax(0,1fr)); } }
+@media (max-width: 480px) { .allocation-fields { grid-template-columns: repeat(4,minmax(0,1fr)); } .allocation-panel { padding: 12px; } }
